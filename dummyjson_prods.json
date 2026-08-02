@@ -1,0 +1,972 @@
+[
+  {
+    "category": "beauty",
+    "title": "Essence Mascara Lash Princess",
+    "img": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp"
+  },
+  {
+    "category": "beauty",
+    "title": "Eyeshadow Palette with Mirror",
+    "img": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/1.webp"
+  },
+  {
+    "category": "beauty",
+    "title": "Powder Canister",
+    "img": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/1.webp"
+  },
+  {
+    "category": "beauty",
+    "title": "Red Lipstick",
+    "img": "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp"
+  },
+  {
+    "category": "beauty",
+    "title": "Red Nail Polish",
+    "img": "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/1.webp"
+  },
+  {
+    "category": "fragrances",
+    "title": "Calvin Klein CK One",
+    "img": "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/1.webp"
+  },
+  {
+    "category": "fragrances",
+    "title": "Chanel Coco Noir Eau De",
+    "img": "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/1.webp"
+  },
+  {
+    "category": "fragrances",
+    "title": "Dior J'adore",
+    "img": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/1.webp"
+  },
+  {
+    "category": "fragrances",
+    "title": "Dolce Shine Eau de",
+    "img": "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/1.webp"
+  },
+  {
+    "category": "fragrances",
+    "title": "Gucci Bloom Eau de",
+    "img": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/1.webp"
+  },
+  {
+    "category": "furniture",
+    "title": "Annibale Colombo Bed",
+    "img": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/1.webp"
+  },
+  {
+    "category": "furniture",
+    "title": "Annibale Colombo Sofa",
+    "img": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/1.webp"
+  },
+  {
+    "category": "furniture",
+    "title": "Bedside Table African Cherry",
+    "img": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/1.webp"
+  },
+  {
+    "category": "furniture",
+    "title": "Knoll Saarinen Executive Conference Chair",
+    "img": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/1.webp"
+  },
+  {
+    "category": "furniture",
+    "title": "Wooden Bathroom Sink With Mirror",
+    "img": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Apple",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/apple/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Beef Steak",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/beef-steak/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Cat Food",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/cat-food/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Chicken Meat",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Cooking Oil",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Cucumber",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/cucumber/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Dog Food",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/dog-food/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Eggs",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/eggs/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Fish Steak",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/fish-steak/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Green Bell Pepper",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Green Chili Pepper",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/green-chili-pepper/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Honey Jar",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/honey-jar/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Ice Cream",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/ice-cream/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Juice",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/juice/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Kiwi",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/kiwi/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Lemon",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/lemon/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Milk",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/milk/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Mulberry",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/mulberry/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Nescafe Coffee",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/nescafe-coffee/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Potatoes",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/potatoes/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Protein Powder",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/protein-powder/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Red Onions",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/red-onions/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Rice",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/rice/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Soft Drinks",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/soft-drinks/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Strawberry",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/strawberry/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Tissue Paper Box",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/tissue-paper-box/1.webp"
+  },
+  {
+    "category": "groceries",
+    "title": "Water",
+    "img": "https://cdn.dummyjson.com/product-images/groceries/water/1.webp"
+  },
+  {
+    "category": "home-decoration",
+    "title": "Decoration Swing",
+    "img": "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/1.webp"
+  },
+  {
+    "category": "home-decoration",
+    "title": "Family Tree Photo Frame",
+    "img": "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/1.webp"
+  },
+  {
+    "category": "home-decoration",
+    "title": "House Showpiece Plant",
+    "img": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/1.webp"
+  },
+  {
+    "category": "home-decoration",
+    "title": "Plant Pot",
+    "img": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/1.webp"
+  },
+  {
+    "category": "home-decoration",
+    "title": "Table Lamp",
+    "img": "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Bamboo Spatula",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Black Aluminium Cup",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Black Whisk",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Boxed Blender",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Carbon Steel Wok",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/carbon-steel-wok/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Chopping Board",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/chopping-board/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Citrus Squeezer Yellow",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/citrus-squeezer-yellow/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Egg Slicer",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/egg-slicer/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Electric Stove",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/electric-stove/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Fine Mesh Strainer",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/fine-mesh-strainer/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Fork",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/fork/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Glass",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/glass/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Grater Black",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/grater-black/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Hand Blender",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/hand-blender/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Ice Cube Tray",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/ice-cube-tray/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Kitchen Sieve",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/kitchen-sieve/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Knife",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/knife/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Lunch Box",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/lunch-box/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Microwave Oven",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Mug Tree Stand",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/mug-tree-stand/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Pan",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/pan/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Plate",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/plate/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Red Tongs",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/red-tongs/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Silver Pot With Glass Cap",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Slotted Turner",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/slotted-turner/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Spice Rack",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spice-rack/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Spoon",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spoon/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Tray",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/tray/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Wooden Rolling Pin",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/wooden-rolling-pin/1.webp"
+  },
+  {
+    "category": "kitchen-accessories",
+    "title": "Yellow Peeler",
+    "img": "https://cdn.dummyjson.com/product-images/kitchen-accessories/yellow-peeler/1.webp"
+  },
+  {
+    "category": "laptops",
+    "title": "Apple MacBook Pro 14 Inch Space Grey",
+    "img": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/1.webp"
+  },
+  {
+    "category": "laptops",
+    "title": "Asus Zenbook Pro Dual Screen Laptop",
+    "img": "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/1.webp"
+  },
+  {
+    "category": "laptops",
+    "title": "Huawei Matebook X Pro",
+    "img": "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/1.webp"
+  },
+  {
+    "category": "laptops",
+    "title": "Lenovo Yoga 920",
+    "img": "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/1.webp"
+  },
+  {
+    "category": "laptops",
+    "title": "New DELL XPS 13 9300 Laptop",
+    "img": "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/1.webp"
+  },
+  {
+    "category": "mens-shirts",
+    "title": "Blue & Black Check Shirt",
+    "img": "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/1.webp"
+  },
+  {
+    "category": "mens-shirts",
+    "title": "Gigabyte Aorus Men Tshirt",
+    "img": "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/1.webp"
+  },
+  {
+    "category": "mens-shirts",
+    "title": "Man Plaid Shirt",
+    "img": "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/1.webp"
+  },
+  {
+    "category": "mens-shirts",
+    "title": "Man Short Sleeve Shirt",
+    "img": "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/1.webp"
+  },
+  {
+    "category": "mens-shirts",
+    "title": "Men Check Shirt",
+    "img": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/1.webp"
+  },
+  {
+    "category": "mens-shoes",
+    "title": "Nike Air Jordan 1 Red And Black",
+    "img": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/1.webp"
+  },
+  {
+    "category": "mens-shoes",
+    "title": "Nike Baseball Cleats",
+    "img": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/1.webp"
+  },
+  {
+    "category": "mens-shoes",
+    "title": "Puma Future Rider Trainers",
+    "img": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/1.webp"
+  },
+  {
+    "category": "mens-shoes",
+    "title": "Sports Sneakers Off White & Red",
+    "img": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/1.webp"
+  },
+  {
+    "category": "mens-shoes",
+    "title": "Sports Sneakers Off White Red",
+    "img": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/1.webp"
+  },
+  {
+    "category": "mens-watches",
+    "title": "Brown Leather Belt Watch",
+    "img": "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/1.webp"
+  },
+  {
+    "category": "mens-watches",
+    "title": "Longines Master Collection",
+    "img": "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/1.webp"
+  },
+  {
+    "category": "mens-watches",
+    "title": "Rolex Cellini Date Black Dial",
+    "img": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/1.webp"
+  },
+  {
+    "category": "mens-watches",
+    "title": "Rolex Cellini Moonphase",
+    "img": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/1.webp"
+  },
+  {
+    "category": "mens-watches",
+    "title": "Rolex Datejust",
+    "img": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/1.webp"
+  },
+  {
+    "category": "mens-watches",
+    "title": "Rolex Submariner Watch",
+    "img": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/1.webp"
+  },
+  {
+    "category": "mobile-accessories",
+    "title": "Amazon Echo Plus",
+    "img": "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/1.webp"
+  },
+  {
+    "category": "mobile-accessories",
+    "title": "Apple Airpods",
+    "img": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/1.webp"
+  },
+  {
+    "category": "mobile-accessories",
+    "title": "Apple AirPods Max Silver",
+    "img": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/1.webp"
+  },
+  {
+    "category": "mobile-accessories",
+    "title": "Apple Airpower Wireless Charger",
+    "img": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/1.webp"
+  },
+  {
+    "category": "mobile-accessories",
+    "title": "Apple HomePod Mini Cosmic Grey",
+    "img": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/1.webp"
+  },
+  {
+    "category": "mobile-accessories",
+    "title": "Apple iPhone Charger",
+    "img": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/1.webp"
+  },
+  {
+    "category": "mobile-accessories",
+    "title": "Apple MagSafe Battery Pack",
+    "img": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/1.webp"
+  },
+  {
+    "category": "mobile-accessories",
+    "title": "Apple Watch Series 4 Gold",
+    "img": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/1.webp"
+  },
+  {
+    "category": "mobile-accessories",
+    "title": "Beats Flex Wireless Earphones",
+    "img": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/1.webp"
+  },
+  {
+    "category": "mobile-accessories",
+    "title": "iPhone 12 Silicone Case with MagSafe Plum",
+    "img": "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/1.webp"
+  },
+  {
+    "category": "mobile-accessories",
+    "title": "Monopod",
+    "img": "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/1.webp"
+  },
+  {
+    "category": "mobile-accessories",
+    "title": "Selfie Lamp with iPhone",
+    "img": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/1.webp"
+  },
+  {
+    "category": "mobile-accessories",
+    "title": "Selfie Stick Monopod",
+    "img": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/1.webp"
+  },
+  {
+    "category": "mobile-accessories",
+    "title": "TV Studio Camera Pedestal",
+    "img": "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/1.webp"
+  },
+  {
+    "category": "motorcycle",
+    "title": "Generic Motorcycle",
+    "img": "https://cdn.dummyjson.com/product-images/motorcycle/generic-motorcycle/1.webp"
+  },
+  {
+    "category": "motorcycle",
+    "title": "Kawasaki Z800",
+    "img": "https://cdn.dummyjson.com/product-images/motorcycle/kawasaki-z800/1.webp"
+  },
+  {
+    "category": "motorcycle",
+    "title": "MotoGP CI.H1",
+    "img": "https://cdn.dummyjson.com/product-images/motorcycle/motogp-ci.h1/1.webp"
+  },
+  {
+    "category": "motorcycle",
+    "title": "Scooter Motorcycle",
+    "img": "https://cdn.dummyjson.com/product-images/motorcycle/scooter-motorcycle/1.webp"
+  },
+  {
+    "category": "motorcycle",
+    "title": "Sportbike Motorcycle",
+    "img": "https://cdn.dummyjson.com/product-images/motorcycle/sportbike-motorcycle/1.webp"
+  },
+  {
+    "category": "skin-care",
+    "title": "Attitude Super Leaves Hand Soap",
+    "img": "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/1.webp"
+  },
+  {
+    "category": "skin-care",
+    "title": "Olay Ultra Moisture Shea Butter Body Wash",
+    "img": "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/1.webp"
+  },
+  {
+    "category": "skin-care",
+    "title": "Vaseline Men Body and Face Lotion",
+    "img": "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/1.webp"
+  },
+  {
+    "category": "smartphones",
+    "title": "iPhone 5s",
+    "img": "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/1.webp"
+  },
+  {
+    "category": "smartphones",
+    "title": "iPhone 6",
+    "img": "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/1.webp"
+  },
+  {
+    "category": "smartphones",
+    "title": "iPhone 13 Pro",
+    "img": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/1.webp"
+  },
+  {
+    "category": "smartphones",
+    "title": "iPhone X",
+    "img": "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/1.webp"
+  },
+  {
+    "category": "smartphones",
+    "title": "Oppo A57",
+    "img": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/1.webp"
+  },
+  {
+    "category": "smartphones",
+    "title": "Oppo F19 Pro Plus",
+    "img": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/1.webp"
+  },
+  {
+    "category": "smartphones",
+    "title": "Oppo K1",
+    "img": "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/1.webp"
+  },
+  {
+    "category": "smartphones",
+    "title": "Realme C35",
+    "img": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/1.webp"
+  },
+  {
+    "category": "smartphones",
+    "title": "Realme X",
+    "img": "https://cdn.dummyjson.com/product-images/smartphones/realme-x/1.webp"
+  },
+  {
+    "category": "smartphones",
+    "title": "Realme XT",
+    "img": "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/1.webp"
+  },
+  {
+    "category": "smartphones",
+    "title": "Samsung Galaxy S7",
+    "img": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/1.webp"
+  },
+  {
+    "category": "smartphones",
+    "title": "Samsung Galaxy S8",
+    "img": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/1.webp"
+  },
+  {
+    "category": "smartphones",
+    "title": "Samsung Galaxy S10",
+    "img": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/1.webp"
+  },
+  {
+    "category": "smartphones",
+    "title": "Vivo S1",
+    "img": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/1.webp"
+  },
+  {
+    "category": "smartphones",
+    "title": "Vivo V9",
+    "img": "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/1.webp"
+  },
+  {
+    "category": "smartphones",
+    "title": "Vivo X21",
+    "img": "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/1.webp"
+  },
+  {
+    "category": "sports-accessories",
+    "title": "American Football",
+    "img": "https://cdn.dummyjson.com/product-images/sports-accessories/american-football/1.webp"
+  },
+  {
+    "category": "sports-accessories",
+    "title": "Baseball Ball",
+    "img": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-ball/1.webp"
+  },
+  {
+    "category": "sports-accessories",
+    "title": "Baseball Glove",
+    "img": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-glove/1.webp"
+  },
+  {
+    "category": "sports-accessories",
+    "title": "Basketball",
+    "img": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/1.webp"
+  },
+  {
+    "category": "sports-accessories",
+    "title": "Basketball Rim",
+    "img": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball-rim/1.webp"
+  },
+  {
+    "category": "sports-accessories",
+    "title": "Cricket Ball",
+    "img": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-ball/1.webp"
+  },
+  {
+    "category": "sports-accessories",
+    "title": "Cricket Bat",
+    "img": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/1.webp"
+  },
+  {
+    "category": "sports-accessories",
+    "title": "Cricket Helmet",
+    "img": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-helmet/1.webp"
+  },
+  {
+    "category": "sports-accessories",
+    "title": "Cricket Wicket",
+    "img": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-wicket/1.webp"
+  },
+  {
+    "category": "sports-accessories",
+    "title": "Feather Shuttlecock",
+    "img": "https://cdn.dummyjson.com/product-images/sports-accessories/feather-shuttlecock/1.webp"
+  },
+  {
+    "category": "sports-accessories",
+    "title": "Football",
+    "img": "https://cdn.dummyjson.com/product-images/sports-accessories/football/1.webp"
+  },
+  {
+    "category": "sports-accessories",
+    "title": "Golf Ball",
+    "img": "https://cdn.dummyjson.com/product-images/sports-accessories/golf-ball/1.webp"
+  },
+  {
+    "category": "sports-accessories",
+    "title": "Iron Golf",
+    "img": "https://cdn.dummyjson.com/product-images/sports-accessories/iron-golf/1.webp"
+  },
+  {
+    "category": "sports-accessories",
+    "title": "Metal Baseball Bat",
+    "img": "https://cdn.dummyjson.com/product-images/sports-accessories/metal-baseball-bat/1.webp"
+  },
+  {
+    "category": "sports-accessories",
+    "title": "Tennis Ball",
+    "img": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-ball/1.webp"
+  },
+  {
+    "category": "sports-accessories",
+    "title": "Tennis Racket",
+    "img": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-racket/1.webp"
+  },
+  {
+    "category": "sports-accessories",
+    "title": "Volleyball",
+    "img": "https://cdn.dummyjson.com/product-images/sports-accessories/volleyball/1.webp"
+  },
+  {
+    "category": "sunglasses",
+    "title": "Black Sun Glasses",
+    "img": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/1.webp"
+  },
+  {
+    "category": "sunglasses",
+    "title": "Classic Sun Glasses",
+    "img": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/1.webp"
+  },
+  {
+    "category": "sunglasses",
+    "title": "Green and Black Glasses",
+    "img": "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/1.webp"
+  },
+  {
+    "category": "sunglasses",
+    "title": "Party Glasses",
+    "img": "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/1.webp"
+  },
+  {
+    "category": "sunglasses",
+    "title": "Sunglasses",
+    "img": "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/1.webp"
+  },
+  {
+    "category": "tablets",
+    "title": "iPad Mini 2021 Starlight",
+    "img": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/1.webp"
+  },
+  {
+    "category": "tablets",
+    "title": "Samsung Galaxy Tab S8 Plus Grey",
+    "img": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/1.webp"
+  },
+  {
+    "category": "tablets",
+    "title": "Samsung Galaxy Tab White",
+    "img": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/1.webp"
+  },
+  {
+    "category": "tops",
+    "title": "Blue Frock",
+    "img": "https://cdn.dummyjson.com/product-images/tops/blue-frock/1.webp"
+  },
+  {
+    "category": "tops",
+    "title": "Girl Summer Dress",
+    "img": "https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/1.webp"
+  },
+  {
+    "category": "tops",
+    "title": "Gray Dress",
+    "img": "https://cdn.dummyjson.com/product-images/tops/gray-dress/1.webp"
+  },
+  {
+    "category": "tops",
+    "title": "Short Frock",
+    "img": "https://cdn.dummyjson.com/product-images/tops/short-frock/1.webp"
+  },
+  {
+    "category": "tops",
+    "title": "Tartan Dress",
+    "img": "https://cdn.dummyjson.com/product-images/tops/tartan-dress/1.webp"
+  },
+  {
+    "category": "vehicle",
+    "title": "300 Touring",
+    "img": "https://cdn.dummyjson.com/product-images/vehicle/300-touring/1.webp"
+  },
+  {
+    "category": "vehicle",
+    "title": "Charger SXT RWD",
+    "img": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/1.webp"
+  },
+  {
+    "category": "vehicle",
+    "title": "Dodge Hornet GT Plus",
+    "img": "https://cdn.dummyjson.com/product-images/vehicle/dodge-hornet-gt-plus/1.webp"
+  },
+  {
+    "category": "vehicle",
+    "title": "Durango SXT RWD",
+    "img": "https://cdn.dummyjson.com/product-images/vehicle/durango-sxt-rwd/1.webp"
+  },
+  {
+    "category": "vehicle",
+    "title": "Pacifica Touring",
+    "img": "https://cdn.dummyjson.com/product-images/vehicle/pacifica-touring/1.webp"
+  },
+  {
+    "category": "womens-bags",
+    "title": "Blue Women's Handbag",
+    "img": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/1.webp"
+  },
+  {
+    "category": "womens-bags",
+    "title": "Heshe Women's Leather Bag",
+    "img": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/1.webp"
+  },
+  {
+    "category": "womens-bags",
+    "title": "Prada Women Bag",
+    "img": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/1.webp"
+  },
+  {
+    "category": "womens-bags",
+    "title": "White Faux Leather Backpack",
+    "img": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/1.webp"
+  },
+  {
+    "category": "womens-bags",
+    "title": "Women Handbag Black",
+    "img": "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/1.webp"
+  },
+  {
+    "category": "womens-dresses",
+    "title": "Black Women's Gown",
+    "img": "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/1.webp"
+  },
+  {
+    "category": "womens-dresses",
+    "title": "Corset Leather With Skirt",
+    "img": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/1.webp"
+  },
+  {
+    "category": "womens-dresses",
+    "title": "Corset With Black Skirt",
+    "img": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/1.webp"
+  },
+  {
+    "category": "womens-dresses",
+    "title": "Dress Pea",
+    "img": "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/1.webp"
+  },
+  {
+    "category": "womens-dresses",
+    "title": "Marni Red & Black Suit",
+    "img": "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/1.webp"
+  },
+  {
+    "category": "womens-jewellery",
+    "title": "Green Crystal Earring",
+    "img": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/1.webp"
+  },
+  {
+    "category": "womens-jewellery",
+    "title": "Green Oval Earring",
+    "img": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/1.webp"
+  },
+  {
+    "category": "womens-jewellery",
+    "title": "Tropical Earring",
+    "img": "https://cdn.dummyjson.com/product-images/womens-jewellery/tropical-earring/1.webp"
+  },
+  {
+    "category": "womens-shoes",
+    "title": "Black & Brown Slipper",
+    "img": "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/1.webp"
+  },
+  {
+    "category": "womens-shoes",
+    "title": "Calvin Klein Heel Shoes",
+    "img": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/1.webp"
+  },
+  {
+    "category": "womens-shoes",
+    "title": "Golden Shoes Woman",
+    "img": "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/1.webp"
+  },
+  {
+    "category": "womens-shoes",
+    "title": "Pampi Shoes",
+    "img": "https://cdn.dummyjson.com/product-images/womens-shoes/pampi-shoes/1.webp"
+  },
+  {
+    "category": "womens-shoes",
+    "title": "Red Shoes",
+    "img": "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/1.webp"
+  },
+  {
+    "category": "womens-watches",
+    "title": "IWC Ingenieur Automatic Steel",
+    "img": "https://cdn.dummyjson.com/product-images/womens-watches/iwc-ingenieur-automatic-steel/1.webp"
+  },
+  {
+    "category": "womens-watches",
+    "title": "Rolex Cellini Moonphase",
+    "img": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-cellini-moonphase/1.webp"
+  },
+  {
+    "category": "womens-watches",
+    "title": "Rolex Datejust Women",
+    "img": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/1.webp"
+  },
+  {
+    "category": "womens-watches",
+    "title": "Watch Gold for Women",
+    "img": "https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/1.webp"
+  },
+  {
+    "category": "womens-watches",
+    "title": "Women's Wrist Watch",
+    "img": "https://cdn.dummyjson.com/product-images/womens-watches/women's-wrist-watch/1.webp"
+  }
+]

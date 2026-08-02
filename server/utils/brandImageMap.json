@@ -1,0 +1,124 @@
+{
+  "Mobiles": {
+    "Apple": "https://placehold.co/600x600/ffffff/000000?text=Apple",
+    "Samsung": "https://placehold.co/600x600/ffffff/000000?text=Samsung",
+    "OnePlus": "https://placehold.co/600x600/ffffff/000000?text=OnePlus",
+    "Google": "https://placehold.co/600x600/ffffff/000000?text=Google",
+    "Xiaomi": "https://placehold.co/600x600/ffffff/000000?text=Xiaomi"
+  },
+  "Laptops": {
+    "Dell": "https://placehold.co/600x600/ffffff/000000?text=Dell",
+    "HP": "https://placehold.co/600x600/ffffff/000000?text=HP",
+    "Lenovo": "https://placehold.co/600x600/ffffff/000000?text=Lenovo",
+    "Apple": "https://placehold.co/600x600/ffffff/000000?text=Apple",
+    "ASUS": "https://placehold.co/600x600/ffffff/000000?text=ASUS"
+  },
+  "Televisions": {
+    "Samsung": "https://placehold.co/600x600/ffffff/000000?text=Samsung",
+    "LG": "https://placehold.co/600x600/ffffff/000000?text=LG",
+    "Sony": "https://placehold.co/600x600/ffffff/000000?text=Sony",
+    "TCL": "https://placehold.co/600x600/ffffff/000000?text=TCL",
+    "Panasonic": "https://placehold.co/600x600/ffffff/000000?text=Panasonic"
+  },
+  "Men's Fashion": {
+    "Nike": "https://placehold.co/600x600/ffffff/000000?text=Nike",
+    "Adidas": "https://placehold.co/600x600/ffffff/000000?text=Adidas",
+    "Puma": "https://placehold.co/600x600/ffffff/000000?text=Puma",
+    "Levi's": "https://placehold.co/600x600/ffffff/000000?text=Levi's",
+    "Zara": "https://placehold.co/600x600/ffffff/000000?text=Zara"
+  },
+  "Women's Fashion": {
+    "H&M": "https://placehold.co/600x600/ffffff/000000?text=H&M",
+    "Zara": "https://placehold.co/600x600/ffffff/000000?text=Zara",
+    "Biba": "https://placehold.co/600x600/ffffff/000000?text=Biba",
+    "Forever 21": "https://placehold.co/600x600/ffffff/000000?text=Forever+21",
+    "FabIndia": "https://placehold.co/600x600/ffffff/000000?text=FabIndia"
+  },
+  "Shoes": {
+    "Nike": "https://placehold.co/600x600/ffffff/000000?text=Nike",
+    "Adidas": "https://placehold.co/600x600/ffffff/000000?text=Adidas",
+    "Reebok": "https://placehold.co/600x600/ffffff/000000?text=Reebok",
+    "Puma": "https://placehold.co/600x600/ffffff/000000?text=Puma",
+    "Skechers": "https://placehold.co/600x600/ffffff/000000?text=Skechers"
+  },
+  "Books": {
+    "Penguin": "https://placehold.co/600x600/ffffff/000000?text=Penguin",
+    "HarperCollins": "https://placehold.co/600x600/ffffff/000000?text=HarperCollins",
+    "Oxford": "https://placehold.co/600x600/ffffff/000000?text=Oxford",
+    "Bloomsbury": "https://placehold.co/600x600/ffffff/000000?text=Bloomsbury"
+  },
+  "Beauty": {
+    "L'Oreal": "https://placehold.co/600x600/ffffff/000000?text=L'Oreal",
+    "Maybelline": "https://placehold.co/600x600/ffffff/000000?text=Maybelline",
+    "Lakme": "https://placehold.co/600x600/ffffff/000000?text=Lakme",
+    "MAC": "https://placehold.co/600x600/ffffff/000000?text=MAC",
+    "Clinique": "https://placehold.co/600x600/ffffff/000000?text=Clinique"
+  },
+  "Kitchen": {
+    "Philips": "https://placehold.co/600x600/ffffff/000000?text=Philips",
+    "Prestige": "https://placehold.co/600x600/ffffff/000000?text=Prestige",
+    "Bajaj": "https://placehold.co/600x600/ffffff/000000?text=Bajaj",
+    "Morphy Richards": "https://placehold.co/600x600/ffffff/000000?text=Morphy+Richards"
+  },
+  "Furniture": {
+    "IKEA": "https://placehold.co/600x600/ffffff/000000?text=IKEA",
+    "Godrej": "https://placehold.co/600x600/ffffff/000000?text=Godrej",
+    "Urban Ladder": "https://placehold.co/600x600/ffffff/000000?text=Urban+Ladder",
+    "Pepperfry": "https://placehold.co/600x600/ffffff/000000?text=Pepperfry"
+  },
+  "Home Decor": {
+    "Home Centre": "https://placehold.co/600x600/ffffff/000000?text=Home+Centre",
+    "Chumbak": "https://placehold.co/600x600/ffffff/000000?text=Chumbak",
+    "FabIndia": "https://placehold.co/600x600/ffffff/000000?text=FabIndia",
+    "D'Decor": "https://placehold.co/600x600/ffffff/000000?text=D'Decor"
+  },
+  "Gaming": {
+    "Sony": "https://placehold.co/600x600/ffffff/000000?text=Sony",
+    "Microsoft": "https://placehold.co/600x600/ffffff/000000?text=Microsoft",
+    "Nintendo": "https://placehold.co/600x600/ffffff/000000?text=Nintendo",
+    "Razer": "https://placehold.co/600x600/ffffff/000000?text=Razer",
+    "Corsair": "https://placehold.co/600x600/ffffff/000000?text=Corsair"
+  },
+  "Headphones": {
+    "Sony": "https://placehold.co/600x600/ffffff/000000?text=Sony",
+    "Bose": "https://placehold.co/600x600/ffffff/000000?text=Bose",
+    "Sennheiser": "https://placehold.co/600x600/ffffff/000000?text=Sennheiser",
+    "JBL": "https://placehold.co/600x600/ffffff/000000?text=JBL",
+    "Boat": "https://placehold.co/600x600/ffffff/000000?text=Boat"
+  },
+  "Watches": {
+    "Rolex": "https://placehold.co/600x600/ffffff/000000?text=Rolex",
+    "Casio": "https://placehold.co/600x600/ffffff/000000?text=Casio",
+    "Fossil": "https://placehold.co/600x600/ffffff/000000?text=Fossil",
+    "Titan": "https://placehold.co/600x600/ffffff/000000?text=Titan",
+    "Seiko": "https://placehold.co/600x600/ffffff/000000?text=Seiko"
+  },
+  "Sports": {
+    "Yonex": "https://placehold.co/600x600/ffffff/000000?text=Yonex",
+    "Wilson": "https://placehold.co/600x600/ffffff/000000?text=Wilson",
+    "Spalding": "https://placehold.co/600x600/ffffff/000000?text=Spalding",
+    "Nivia": "https://placehold.co/600x600/ffffff/000000?text=Nivia",
+    "Decathlon": "https://placehold.co/600x600/ffffff/000000?text=Decathlon"
+  },
+  "Toys": {
+    "LEGO": "https://placehold.co/600x600/ffffff/000000?text=LEGO",
+    "Hasbro": "https://placehold.co/600x600/ffffff/000000?text=Hasbro",
+    "Mattel": "https://placehold.co/600x600/ffffff/000000?text=Mattel",
+    "Hot Wheels": "https://placehold.co/600x600/ffffff/000000?text=Hot+Wheels",
+    "Fisher-Price": "https://placehold.co/600x600/ffffff/000000?text=Fisher-Price"
+  },
+  "Grocery": {
+    "Nestle": "https://placehold.co/600x600/ffffff/000000?text=Nestle",
+    "Britannia": "https://placehold.co/600x600/ffffff/000000?text=Britannia",
+    "Amul": "https://placehold.co/600x600/ffffff/000000?text=Amul",
+    "Tata": "https://placehold.co/600x600/ffffff/000000?text=Tata",
+    "ITC": "https://placehold.co/600x600/ffffff/000000?text=ITC"
+  },
+  "Pets": {
+    "Pedigree": "https://placehold.co/600x600/ffffff/000000?text=Pedigree",
+    "Whiskas": "https://placehold.co/600x600/ffffff/000000?text=Whiskas",
+    "Royal Canin": "https://placehold.co/600x600/ffffff/000000?text=Royal+Canin",
+    "Himalaya": "https://placehold.co/600x600/ffffff/000000?text=Himalaya",
+    "Drools": "https://placehold.co/600x600/ffffff/000000?text=Drools"
+  }
+}
